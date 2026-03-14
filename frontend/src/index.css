@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Set the default background and text color for the whole app */
+body {
+  @apply bg-f1-gray-light text-f1-black font-sans;
+}
